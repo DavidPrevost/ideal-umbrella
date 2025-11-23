@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Environment
+.env
+
+# Hardhat
+cache/
+artifacts/
+typechain-types/
+
+# Coverage
+coverage/
+coverage.json
+
+# Deployment files (contain addresses)
+deployment-*.json
+
+# OS
+.DS_Store
+Thumbs.db
